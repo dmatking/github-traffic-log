@@ -4570,7 +4570,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-11-25,esp32-idf-new,1,1,2,1,2,0
 2026-11-25,esp32-notes,0,0,1,1,1,0
 2026-11-25,esp32-p4-demos,0,0,1,1,2,0
-2026-11-25,esp32-p4-webradio,0,0,3,3,17,1
+2026-11-25,esp32-p4-webradio,0,0,3,3,17,2
 2026-11-25,esp32-p4-wifi-starter,1,1,1,1,5,0
 2026-11-25,esp32-t4-demos,0,0,2,1,1,0
 2026-11-25,esp32-terminal,0,0,3,2,10,0
@@ -4590,7 +4590,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-11-26,esp32-idf-new,1,1,0,0,2,0
 2026-11-26,esp32-notes,0,0,0,0,1,0
 2026-11-26,esp32-p4-demos,0,0,0,0,2,0
-2026-11-26,esp32-p4-webradio,2,1,2,1,17,1
+2026-11-26,esp32-p4-webradio,2,1,2,1,17,2
 2026-11-26,esp32-p4-wifi-starter,4,3,0,0,5,0
 2026-11-26,esp32-t4-demos,0,0,0,0,1,0
 2026-11-26,esp32-terminal,0,0,1,1,10,0
@@ -4610,7 +4610,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-11-27,esp32-idf-new,1,1,0,0,2,0
 2026-11-27,esp32-notes,0,0,2,2,1,0
 2026-11-27,esp32-p4-demos,0,0,0,0,2,0
-2026-11-27,esp32-p4-webradio,2,2,2,2,17,1
+2026-11-27,esp32-p4-webradio,2,2,2,2,17,2
 2026-11-27,esp32-p4-wifi-starter,1,1,0,0,5,0
 2026-11-27,esp32-t4-demos,0,0,0,0,1,0
 2026-11-27,esp32-terminal,0,0,0,0,10,0
@@ -4630,7 +4630,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-11-28,esp32-idf-new,1,1,0,0,2,0
 2026-11-28,esp32-notes,0,0,3,2,1,0
 2026-11-28,esp32-p4-demos,0,0,0,0,2,0
-2026-11-28,esp32-p4-webradio,1,1,1,1,17,1
+2026-11-28,esp32-p4-webradio,1,1,1,1,17,2
 2026-11-28,esp32-p4-wifi-starter,0,0,0,0,5,0
 2026-11-28,esp32-t4-demos,0,0,0,0,1,0
 2026-11-28,esp32-terminal,0,0,6,6,10,0
@@ -4650,7 +4650,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-11-29,esp32-idf-new,0,0,3,2,2,0
 2026-11-29,esp32-notes,0,0,0,0,1,0
 2026-11-29,esp32-p4-demos,0,0,3,3,2,0
-2026-11-29,esp32-p4-webradio,6,6,0,0,17,1
+2026-11-29,esp32-p4-webradio,6,6,0,0,17,2
 2026-11-29,esp32-p4-wifi-starter,1,1,2,2,5,0
 2026-11-29,esp32-t4-demos,0,0,4,4,1,0
 2026-11-29,esp32-terminal,0,0,15,14,10,0
@@ -4670,7 +4670,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-11-30,esp32-idf-new,0,0,3,3,2,0
 2026-11-30,esp32-notes,0,0,0,0,1,0
 2026-11-30,esp32-p4-demos,0,0,0,0,2,0
-2026-11-30,esp32-p4-webradio,4,4,3,3,17,1
+2026-11-30,esp32-p4-webradio,4,4,3,3,17,2
 2026-11-30,esp32-p4-wifi-starter,0,0,1,1,5,0
 2026-11-30,esp32-t4-demos,0,0,0,0,1,0
 2026-11-30,esp32-terminal,0,0,10,10,10,0
@@ -4690,7 +4690,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-12-01,esp32-idf-new,0,0,3,3,2,0
 2026-12-01,esp32-notes,0,0,0,0,1,0
 2026-12-01,esp32-p4-demos,0,0,0,0,2,0
-2026-12-01,esp32-p4-webradio,2,2,2,2,17,1
+2026-12-01,esp32-p4-webradio,2,2,2,2,17,2
 2026-12-01,esp32-p4-wifi-starter,2,2,1,1,5,0
 2026-12-01,esp32-t4-demos,0,0,0,0,1,0
 2026-12-01,esp32-terminal,3,2,12,12,10,0
@@ -4710,7 +4710,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-12-02,esp32-idf-new,1,1,2,2,2,0
 2026-12-02,esp32-notes,0,0,2,2,1,0
 2026-12-02,esp32-p4-demos,0,0,2,2,2,0
-2026-12-02,esp32-p4-webradio,2,2,2,2,17,1
+2026-12-02,esp32-p4-webradio,2,2,2,2,17,2
 2026-12-02,esp32-p4-wifi-starter,1,1,3,3,5,0
 2026-12-02,esp32-t4-demos,0,0,2,2,1,0
 2026-12-02,esp32-terminal,0,0,10,10,10,0
@@ -4730,7 +4730,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-12-03,esp32-idf-new,0,0,0,0,2,0
 2026-12-03,esp32-notes,0,0,1,1,1,0
 2026-12-03,esp32-p4-demos,0,0,0,0,2,0
-2026-12-03,esp32-p4-webradio,0,0,4,4,17,1
+2026-12-03,esp32-p4-webradio,0,0,4,4,17,2
 2026-12-03,esp32-p4-wifi-starter,2,2,1,1,5,0
 2026-12-03,esp32-t4-demos,0,0,1,1,1,0
 2026-12-03,esp32-terminal,0,0,13,13,10,0
@@ -4750,7 +4750,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-12-04,esp32-idf-new,1,1,0,0,2,0
 2026-12-04,esp32-notes,1,1,0,0,1,0
 2026-12-04,esp32-p4-demos,0,0,0,0,2,0
-2026-12-04,esp32-p4-webradio,5,2,9,4,17,1
+2026-12-04,esp32-p4-webradio,5,2,9,4,17,2
 2026-12-04,esp32-p4-wifi-starter,0,0,1,1,5,0
 2026-12-04,esp32-t4-demos,0,0,0,0,1,0
 2026-12-04,esp32-terminal,0,0,16,14,10,0
@@ -4770,7 +4770,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-12-05,esp32-idf-new,0,0,0,0,2,0
 2026-12-05,esp32-notes,0,0,1,1,1,0
 2026-12-05,esp32-p4-demos,0,0,0,0,2,0
-2026-12-05,esp32-p4-webradio,1,1,1,1,17,1
+2026-12-05,esp32-p4-webradio,1,1,1,1,17,2
 2026-12-05,esp32-p4-wifi-starter,0,0,1,1,5,0
 2026-12-05,esp32-t4-demos,0,0,0,0,1,0
 2026-12-05,esp32-terminal,0,0,1,1,10,0
@@ -4790,7 +4790,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-12-06,esp32-idf-new,0,0,8,6,2,0
 2026-12-06,esp32-notes,0,0,2,2,1,0
 2026-12-06,esp32-p4-demos,0,0,1,1,2,0
-2026-12-06,esp32-p4-webradio,0,0,0,0,17,1
+2026-12-06,esp32-p4-webradio,0,0,0,0,17,2
 2026-12-06,esp32-p4-wifi-starter,1,1,2,1,5,0
 2026-12-06,esp32-t4-demos,0,0,0,0,1,0
 2026-12-06,esp32-terminal,0,0,1,1,10,0
@@ -4810,7 +4810,7 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-12-07,esp32-idf-new,0,0,0,0,2,0
 2026-12-07,esp32-notes,0,0,1,1,1,0
 2026-12-07,esp32-p4-demos,0,0,0,0,2,0
-2026-12-07,esp32-p4-webradio,2,2,0,0,17,1
+2026-12-07,esp32-p4-webradio,2,2,0,0,17,2
 2026-12-07,esp32-p4-wifi-starter,1,1,2,2,5,0
 2026-12-07,esp32-t4-demos,0,0,0,0,1,0
 2026-12-07,esp32-terminal,0,0,1,1,10,0
@@ -4822,4 +4822,24 @@ date,repo,views,view_uniques,clones,clone_uniques,stars,forks
 2026-12-07,m5stack-tab5-ssh-terminal,0,0,0,0,0,0
 2026-12-07,m5stack-tab5-video-stream,7,1,2,2,4,0
 2026-12-07,shell-toys,0,0,2,1,0,0
+2026-12-08,display-sim,0,0,0,0,0,0
+2026-12-08,dmatking,0,0,0,0,0,0
+2026-12-08,dtlab,0,0,1,1,0,0
+2026-12-08,esp32-ble-kbd-host,0,0,1,1,1,0
+2026-12-08,esp32-gh-dashboard,0,0,4,3,2,0
+2026-12-08,esp32-idf-new,0,0,0,0,2,0
+2026-12-08,esp32-notes,0,0,0,0,1,0
+2026-12-08,esp32-p4-demos,0,0,2,1,2,0
+2026-12-08,esp32-p4-webradio,3,3,3,3,17,2
+2026-12-08,esp32-p4-wifi-starter,0,0,1,1,5,0
+2026-12-08,esp32-t4-demos,0,0,2,1,1,0
+2026-12-08,esp32-terminal,0,0,1,1,10,0
+2026-12-08,esp32-video-stream,1,1,3,2,1,1
+2026-12-08,esp32-wifi-prov,0,0,0,0,0,0
+2026-12-08,esp32-wolfssh-client,0,0,1,1,1,0
+2026-12-08,github-traffic-log,0,0,4,2,0,0
+2026-12-08,m5stack-tab5-gps,4,4,1,1,12,1
 2026-12-08,m5stack-tab5-ssh-terminal,0,0,0,0,0,0
+2026-12-08,m5stack-tab5-video-stream,0,0,3,1,4,0
+2026-12-08,shell-toys,0,0,1,1,0,0
+2026-12-09,m5stack-tab5-ssh-terminal,0,0,0,0,0,0
